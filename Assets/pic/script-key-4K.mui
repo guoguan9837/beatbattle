@@ -1,0 +1,123 @@
+@version 3.3.5
+@include base.mui
+press-[1,2,3,4]
+    anchor=4
+    zindex=120
+    frame2=pr/0-0
+    interval=150
+    blend=1
+press-1
+    frame=pr1/0-0
+    size=42.5%,585
+    pos=26.25%,427.5
+    flip=0
+press-2
+    frame=pr2/0-0
+    size=25%,585
+    pos=37.5%,427.5
+    flip=0
+press-3
+    frame=pr2/0-0
+    size=25%,585
+    pos=62.5%,427.5
+press-4
+    frame=pr1/0-0
+    size=42.5%,585
+    pos=73.75%,427.5
+_bg4l
+    tex=bg.png
+    size=50%,720
+    anchor=4
+    pos=25%,360
+    zindex=-111
+    flip=0
+_bg4r
+    tex=bg.png
+    size=50%,720
+    anchor=4
+    pos=75%,360
+    zindex=-111
+_buttonl
+    tex=button.png
+    size=50%,135
+    anchor=4
+    pos=25%,67.5
+    zindex=115
+    flip=0
+_buttonr
+    tex=button.png
+    size=50%,135
+    anchor=4
+    pos=75%,67.5
+    zindex=115
+note-[1,2,3,4]
+    size=8%,30
+    size2=26.6%,30
+    type=2
+    type2=1
+    tex2=notel.png
+    tex3=notet.png
+    anchor=4
+    toggle=1+2
+note-1
+    tex=note1.png
+    tex5=note1h.png
+    pos=36.08%,720
+    pos2=10.1%,34
+note-2
+    tex=note2.png
+    tex5=note2h.png
+    pos=45.36%,720
+    pos2=36.7%,34
+note-3
+    tex=note3.png
+    tex5=note3h.png
+    pos=54.64%,720
+    pos2=63.3%,34
+note-4
+    tex=note4.png
+    tex5=note4h.png
+    pos=63.92%,720
+    pos2=89.9%,34
+key-[1,2,3,4]
+    size=27.5%,135
+    anchor=7
+    tex=pre0.png
+    zindex=114
+key-1
+    tex2=pre4.png
+    pos=13.75%,0
+    flip=0
+key-2
+    tex2=pre3.png
+    pos=36.25%,0
+    flip=0
+key-3
+    tex2=pre3.png
+    pos=63.75%,0
+key-4
+    tex2=pre4.png
+    pos=86.25%,0
+hit-[1,2,3,4]
+    anchor=4
+    size=500,500
+    frame=hit/1-8
+    frame2=hitl/1-16
+    frame3=hit/1-8
+    interval=30
+    blend=1
+    zindex=150
+hit-1
+    pos=14.375%,95
+hit-2
+    pos=38.125%,95
+hit-3
+    pos=61.875%,95
+hit-4
+    pos=85.625%,95
+touch
+    type=1
+    rect=4.7%,0,22.65%,340
+    rect2=27.34%,0,22.65%,340
+    rect3=50%,0,22.65%,340
+    rect4=72.66%,0,22.65%,340

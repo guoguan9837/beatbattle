@@ -1,0 +1,154 @@
+@version 3.3.5
+@include base.mui
+@texpack 6k
+press-[1,2,3,4,5,6]
+    anchor=4
+    zindex=120
+    interval=150
+    blend=1
+press-1
+    frame=pr6/0-0
+    size=42.5%,585
+    pos=25%,427.5
+    flip=0
+press-2
+    frame=pr7/0-0
+    size=32.5%,585
+    pos=33.75%,427.5
+    flip=0
+press-3
+    frame=pr8/0-0
+    size=16.25%,585
+    pos=41.875%,427.5
+    flip=0
+press-4
+    frame=pr8/0-0
+    size=16.25%,585
+    pos=58.125%,427.5
+press-5
+    frame=pr7/0-0
+    size=32.5%,585
+    pos=66.25%,427.5
+press-6
+    frame=pr6/0-0
+    size=42.5%,585
+    pos=75%,427.5
+_bg6l
+    tex=bg6.png
+    size=50%,720
+    anchor=4
+    pos=25%,360
+    zindex=-111
+    flip=0
+_bg6r
+    tex=bg6.png
+    size=50%,720
+    anchor=4
+    pos=75%,360
+    zindex=-111
+_button6l
+    tex=button6.png
+    size=50%,135
+    anchor=4
+    pos=25%,67.5
+    zindex=115
+    flip=0
+_button6r
+    tex=button6.png
+    size=50%,135
+    anchor=4
+    pos=75%,67.5
+    zindex=115
+note-[1,2,3,4,5,6]
+    size=5.33%,30
+    size2=17.73%,30
+    type=2
+    type2=1
+    tex2=note6l.png
+    tex3=notea6h.png
+    anchor=4
+note-1
+    tex=notea.png
+    tex5=noteat.png
+    pos=34.53%,720
+    pos2=5.67%,34
+note-2
+    tex=noteb.png
+    tex5=notebt.png
+    pos=40.72%,720
+    pos2=23.4%,34
+note-3
+    tex=notec.png
+    tex5=notect.png
+    pos=46.91%,720
+    pos2=41.13%,34
+note-4
+    tex=notec2.png
+    tex5=notec2t.png
+    pos=53.09%,720
+    pos2=58.87%,34
+note-5
+    tex=noteb2.png
+    tex5=noteb2t.png
+    pos=59.28%,720
+    pos2=76.6%,34
+note-6
+    tex=notea2.png
+    tex5=notea2t.png
+    pos=65.47%,720
+    pos2=94.33%,34
+key-[1,2,3,4,5,6]
+    size=20%,135
+    anchor=7
+    tex=pre7.png
+    zindex=114
+key-1
+    tex2=pre8.png
+    pos=10%,0
+    flip=0
+key-2
+    tex2=pre9.png
+    pos=25%,0
+    flip=0
+key-3
+    tex2=pre10.png
+    pos=40%,0
+    flip=0
+key-4
+    tex2=pre10.png
+    pos=60%,0
+key-5
+    tex2=pre9.png
+    pos=75%,0
+key-6
+    tex2=pre8.png
+    pos=90%,0
+hit-[1,2,3,4,5,6]
+    anchor=4
+    size=500,500
+    frame=hit/1-8
+    frame2=hitl/1-16
+    frame3=hit/1-8
+    interval=30
+    blend=1
+    zindex=150
+hit-1
+    pos=10.42%,95
+hit-2
+    pos=26.25%,95
+hit-3
+    pos=42.08%,95
+hit-4
+    pos=57.92%,95
+hit-5
+    pos=73.75%,95
+hit-6
+    pos=89.58%,95
+touch
+    type=1
+    rect=3.5%,0,15.5%,340
+    rect2=19%,0,15.5%,340
+    rect3=34.5%,0,15.5%,340
+    rect4=50%,0,15.5%,340
+    rect5=65.5%,0,15.5%,340
+    rect6=81%,0,15.5%,340

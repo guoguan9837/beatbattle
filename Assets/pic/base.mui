@@ -1,0 +1,141 @@
+#From RhythmMaster
+#Made by dragonf(Ati)
+@apply 3d
+@angle 40
+@texpack light
+@texpack main
+@texpack main2
+@texpack judgement
+@texpack note
+:ic
+    name=sx,from=0.75,to=-0.75,atime=(0,200),repeat=(1000,1600)
+    name=sx,from=-0.75,to=0.75,atime=(200,400),repeat=(1000,1600)
+_icon
+    tex=icon.png
+    motion=ic
+    size=66,66
+    pos=95.83%,670.5
+    anchor=4
+    zindex=120
+_hp
+    tex=hp.png
+    size=100%,108
+    anchor=4
+    pos=50%,666
+    zindex=112
+    flip=0
+score-hp
+	   type=0
+    tex=hpa.png
+    pos=17.5%,680
+    anchor=4
+    size=30.94%,38
+    zindex=113
+_bgprogress
+    anchor=0
+    tex=bgprogress.png
+    size=19.38%,260
+    pos=1.14%,463
+    zindex=112
+progress
+    type=0
+    tex=pro.png
+    pos=10.57%,354
+    anchor=4
+    size=17.19%,202.5
+    zindex=114
+judge-1
+    type=1
+    frame=judge/0-3
+    size=392,95
+    pos=50%,500
+    anchor=4
+    zindex=120
+    interval=16.67
+score-combo
+    frame=combo/0-9
+    fsize=64
+    pos=50%,453
+    pos2=1.0px,0
+    anchor=1
+    interval=150
+    zindex=121
+score-acc
+    frame=score/0-11
+    fsize=46
+    pos=15.63%,630
+    pos2=1.0px,0
+    anchor=1
+    interval=150
+    zindex=110
+score-score
+    frame=score/0-9
+    fsize=32
+    pos=76.78%,674
+    pos2=1.1px,0
+    anchor=4
+    interval=30
+    zindex=115
+hit-[1-6]
+    opacity=65
+press-[1-6]
+    opacity=65
+key-[1-6]
+	opacity=75
+_meta-title
+    type=1
+    text={title}
+	color=#00FFFF
+    fsize=20
+    pos=100%-10,620
+    anchor=5
+    zindex=-112
+_meta-artist
+    type=1
+    text={artist}
+    fsize=20
+    color=#3299CC
+    pos=100%-10,600
+    anchor=5
+    zindex=-112
+_meta-creator
+    type=1
+    text={creator}
+    fsize=20
+    color=#007FFF
+    pos=100%-10,580
+    anchor=5
+    zindex=-112
+_meta-version
+    type=1
+    text={version}
+    fsize=20
+    color=#0000FF
+    pos=100%-10,560
+    anchor=5
+    zindex=-112
+_meta-player
+    type=1
+    text={player}
+    fsize=20
+    color=#ffffff
+    pos=100%-10,540
+    anchor=5
+    zindex=-112
+#3.4.5 limit
+@version 3.4.5
+hit-fast
+    frame=hitf/1-25
+    size=72,60
+    pos=50%-160,450
+    anchor=1
+    interval=12
+    zindex=121
+    flip=0
+hit-slow
+    frame=hitf/1-25
+    size=72,60
+    pos=50%+160,450
+    anchor=1
+    interval=12
+    zindex=121
